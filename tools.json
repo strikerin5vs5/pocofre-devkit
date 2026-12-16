@@ -1,0 +1,8 @@
+[
+  {
+    "id": "exsample1",
+    "name": "画像を表示",
+    "icon": "tool_catalog/assets/image-display.jpg",
+    "shared": ["shared/fuzzy-match.js"]
+  }
+]

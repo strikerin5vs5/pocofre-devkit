@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="title description" lang="ja">
+  <title id="title">ぽこフレの手話ツール開発環境</title>
+  <desc id="description">開発PCのPythonサーバーとスマホのぽこフレが、同じWi-Fiルーターを介してHTTPSで通信します。スマホから取得や更新をリクエストし、PCはHTML、CSS、JavaScript、画像を配信します。手話認識とツールの実行はスマホ内で完結します。</desc>
+  <style>
+    text {
+      font-family: "Hiragino Sans", "Yu Gothic", Meiryo, "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+      font-size: 21px;
+      font-weight: 500;
+      fill: #263e48;
+    }
+    .heading { font-size: 36px; font-weight: 700; }
+    .label { font-size: 26px; font-weight: 700; }
+    .note { font-size: 20px; }
+    .blue { fill: #1d548a; }
+    .green { fill: #106252; }
+    .strong { font-weight: 700; }
+    .white { fill: #fff; }
+    .line { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4; }
+  </style>
+  <rect width="1200" height="490" rx="28" fill="#fbfaf6"/>
+  <rect x="16" y="16" width="396" height="458" rx="23" fill="#e7f1fc"/>
+  <rect x="788" y="16" width="396" height="458" rx="23" fill="#e1f3eb"/>
+
+  <!-- Development PC -->
+  <g class="line" stroke="#1d548a" transform="translate(65 48)">
+    <rect x="6" y="0" width="82" height="56" rx="6" fill="#fff"/>
+    <path d="M-2 56h98l-7 10H5Z" fill="#a7c9ef"/>
+    <path d="m34 18-10 10 10 10m26-20 10 10-10 10M51 14l-8 28"/>
+  </g>
+  <text x="187" y="75" class="heading blue">開発PC</text>
+  <text x="188" y="109" class="blue">Windows / Mac</text>
+  <rect x="36" y="142" width="356" height="100" rx="15" fill="#fff"/>
+  <g text-anchor="middle">
+    <text x="214" y="181" class="label blue">エディタで編集</text>
+    <text x="214" y="219" class="note">HTML・CSS・JavaScript・画像</text>
+    <path class="line" stroke="#1d548a" d="M214 252v24m-10-10 10 10 10-10"/>
+    <rect x="36" y="287" width="356" height="110" rx="15" fill="#1d548a"/>
+    <text x="214" y="333" class="label white">Pythonサーバー</text>
+    <text x="214" y="370" class="white">ツール一式を配信</text>
+  </g>
+  <g class="line" stroke="#1d548a" style="stroke-width:3" transform="translate(46 426)">
+    <rect width="30" height="23" rx="3"/>
+    <path d="M1 7h28"/>
+  </g>
+  <text x="88" y="446" class="note blue strong">ブラウザでQR表示・再読み込み</text>
+
+  <!-- Local network. Requests originate on the phone. -->
+  <g transform="translate(600 47)" class="line" stroke="#354d56">
+    <path d="M-45 64V28M45 64V28"/>
+    <rect x="-53" y="57" width="106" height="29" rx="9" fill="#fff"/>
+    <path d="M-31 87v4M31 87v4"/>
+    <path d="M-32 17Q0-10 32 17M-21 28Q0 10 21 28M-10 39Q0 30 10 39" stroke="#b35726" style="stroke-width:6"/>
+    <circle cy="48" r="3.7" fill="#b35726" stroke="none"/>
+    <path d="M-36 72h11M-16 72h8"/>
+    <circle cx="33" cy="72" r="4" fill="#218571" stroke="none"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="180" class="label">Wi-Fiルーター</text>
+    <text x="600" y="214">同じLANに接続</text>
+    <text x="600" y="290" class="green strong">ツールの取得・更新の確認</text>
+    <path d="M788 311H428" fill="none" stroke="#106252" stroke-width="5"/>
+    <path d="M410 311l23-12v24Z" fill="#106252"/>
+    <text x="600" y="358" class="blue strong">一覧（JSON）・ツール（ZIP）</text>
+    <path d="M412 379H772" fill="none" stroke="#1d548a" stroke-width="5"/>
+    <path d="M790 379l-23-12v24Z" fill="#1d548a"/>
+  </g>
+  <g class="line" stroke="#354d56" transform="translate(505 423)" style="stroke-width:3">
+    <rect x="0" y="9" width="22" height="17" rx="4"/>
+    <path d="M5 9V6a6 6 0 0 1 12 0v3"/>
+  </g>
+  <text x="540" y="445" class="note strong">HTTPSで暗号化</text>
+
+  <!-- Everything to the right of the network runs inside the app. -->
+  <g class="line" stroke="#106252" transform="translate(849 40)">
+    <rect width="54" height="85" rx="11" fill="#fff"/>
+    <path d="M20 9h14M22 76h10"/>
+    <rect x="10" y="21" width="34" height="42" rx="8" fill="#b4e4d1" stroke="none"/>
+    <path d="M18 35v3m18-3v3M20 48q7 8 14 0" style="stroke-width:3.5"/>
+  </g>
+  <text x="935" y="75" class="heading green">ぽこフレ</text>
+  <text x="936" y="109" class="green">Android / iPhone</text>
+  <rect x="808" y="142" width="356" height="100" rx="15" fill="#fff"/>
+  <g text-anchor="middle">
+    <text x="986" y="181" class="label green">カメラで手話を認識</text>
+    <text x="986" y="219">例「こんにちは」</text>
+    <path class="line" stroke="#106252" d="M986 252v24m-10-10 10 10 10-10"/>
+    <rect x="808" y="287" width="356" height="110" rx="15" fill="#106252"/>
+    <text x="986" y="333" class="label white">アプリ内のWebView</text>
+    <text x="986" y="370" class="white">JavaScriptで画面を更新</text>
+    <text x="986" y="446" class="note green strong">映像・骨格・認識結果は端末内のみ</text>
+  </g>
+</svg>
