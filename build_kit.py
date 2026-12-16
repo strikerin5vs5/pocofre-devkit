@@ -14,7 +14,7 @@ def build(destination):
         root = "dev_server/"
         for filename in ("server.py", "start.py", "connect.html", "requirements.txt",
                          "start_mac.command", "start_windows.cmd",
-                         "README.md", "docs/dev-environment.svg", "docs/guide.pdf", "README.txt",
+                         "LICENSE.md", "README.md", "docs/dev-environment.svg", "docs/guide.pdf", "README.txt",
                          "docs/DEV_SIGN_AI_API_MANUAL.md"):
             kit.write(HERE / filename, root + filename)
         kit.writestr(root + "tools.json", json.dumps([example], ensure_ascii=False, indent=2) + "\n")
