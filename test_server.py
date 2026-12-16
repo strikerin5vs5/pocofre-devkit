@@ -127,6 +127,10 @@ class PortableKitTest(unittest.TestCase):
                 self.assertIn("dev_server/docs/dev-environment.svg", kit.namelist())
                 self.assertIn("docs/guide.pdf", readme)
                 self.assertTrue(kit.read("dev_server/docs/guide.pdf").startswith(b"%PDF-"))
+                manual = "docs/DEV_SIGN_AI_API_MANUAL.md"
+                self.assertIn(f"]({manual})", readme)
+                self.assertIn(manual, kit.read("dev_server/README.txt").decode("utf-8"))
+                self.assertIn("window.onRecognitionResult", kit.read("dev_server/" + manual).decode("utf-8"))
                 kit.extractall(Path(tmp) / "別の PC")
             clone = Path(tmp) / "別の PC" / "dev_server"
             entries = server.tools(clone, clone / "tools.json")

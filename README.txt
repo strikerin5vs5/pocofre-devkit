@@ -105,11 +105,16 @@ Windowsで py が使えない場合は、Python 3を起動できる python で p
 ・スマホでは端末内の専用オリジンを使います。外部CDNやPC上のAPIには依存せず相対パスを使用してください。
 
 JavaScript から利用できる機能
+  手話を文字で表示するサンプルと各APIの引数・戻り値は、docs/DEV_SIGN_AI_API_MANUAL.md をご覧ください。
+  Android、iPhone の両方で同じコードを使えます。
+
   window.onRecognitionResult = ({surface, text, source}) => {
     document.getElementById('title').textContent = text || surface;
   };
   window.onOverlayShown はページの準備完了時に呼ばれます。認識イベントは表示中の新しい結果だけです。
-  surface は読み、text は第一候補、source は sign です。認識結果を開発PCに送り返すAPIはありません。
+  surface は読み、text は第一候補です。指文字で伝えた言葉も、認識されると同じ形式で届きます。
+  source は常に "sign" です。開発ツールでは指文字かどうかの判定結果や確率は受け取れません。
+  認識結果を開発PCに送り返すAPIはありません。
   window.AndroidOverlay.getApiInfo() はJSON文字列を返し、environment は development です。
   getCapabilities()、speakText(text)、stopSpeech()、requestClose()、log(message) と
   saveState(key, value)、loadState(key)、clearState(key) が使えます。状態は接続単位・ツール単位で分離します。
